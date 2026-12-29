@@ -13,11 +13,8 @@ Hi, I'm Mohamed Ayoub Eleuch, a software engineer focused on backend systems, AW
 
 - **[Competitive Programming Solutions](https://github.com/AyoubElleuch/Competitive-Programming-Solutions)** ([Explorer](https://www.mohamedayoubeleuch.com/cpp-solutions)): 79 C++ solutions and 66 write-ups covering graphs, disjoint-set union, and dynamic programming (commits since 2021).
 - **[Reverse Engineer Anything (`morluto/rea`)](https://github.com/morluto/rea/pulls?q=is%3Apr+is%3Amerged+author%3AAyoubElleuch)**: 5 merged pull requests across Unicode framing, schema diagnostics, JavaScript request tests, and analysis routing.
-- **[Prime Search Lab](https://github.com/AyoubElleuch/prime-search-lab)** ([Write-up](https://www.mohamedayoubeleuch.com/math-lab)): Postmortem of a silent OpenMP race condition in a parallel C++20 prime finder, paired with a 432-run GMP 6.3 benchmark.
 - **[Crossword Genetic Algorithm](https://github.com/AyoubElleuch/Crossword-Genetic-Algorithm)**: Pure Python 3 genetic algorithm (zero external dependencies) evolving crossword layouts with DFS connectivity checks.
 
 ## Certificates
 
-- [AWS Certified Solutions Architect - Associate](https://cp.certmetrics.com/amazon/en/public/verify/credential/1d97eb72b7df404e9c5d21cbe2d38e58)
-- [AWS Certified AI Practitioner](https://cp.certmetrics.com/amazon/en/public/verify/credential/bf28a394350a4fa78cddb8074385b3aa)
-- [AWS Certified Cloud Practitioner](https://cp.certmetrics.com/amazon/en/public/verify/credential/48bd846c58b24187bf0c52a1f8f6d26e)
+[AWS Certified Solutions Architect - Associate](https://cp.certmetrics.com/amazon/en/public/verify/credential/1d97eb72b7df404e9c5d21cbe2d38e58) [AWS Certified AI Practitioner](https://cp.certmetrics.com/amazon/en/public/verify/credential/bf28a394350a4fa78cddb8074385b3aa) [AWS Certified Cloud Practitioner](https://cp.certmetrics.com/amazon/en/public/verify/credential/48bd846c58b24187bf0c52a1f8f6d26e)
